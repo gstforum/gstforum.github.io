@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://w3.org">
+<channel>
+    <title>Great Source Tutorials</title>
+    <link>https://yourdomain.com</link>
+    <description>Half-Life 2 Hammer Editor tutorials.</description>
+    <language>en-us</language>
+    <atom:link href="https://yourdomain.com" rel="self" type="application/rss+xml" />
+
+    <item>
+        <title>npc_zombie</title>
+        <link>https://yourdomain.com</link>
+        <guid>https://yourdomain.com</guid>
+        <pubDate>Sat, 05 Dec 2026 13:00:00 -0800</pubDate>
+        <description>Npc_zombie, the zombie npc that will walk and attack the player. Learn how to set up a waking zombie prefab in Half-Life 2's Hammer Editor.</description>
+    </item>
+
+    <item>
+        <title>npc_citizen</title>
+        <link>https://yourdomain.com</link>
+        <guid>https://yourdomain.com</guid>
+        <pubDate>Fri, 04 Dec 2026 12:00:00 -0800</pubDate>
+        <description>Tutorial for npc_citizen in Source.</description>
+    </item>
+    
+    <!-- Add a new <item> block here whenever you publish a new tutorial -->
+</channel>
+</rss>
