@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <style>
+body {
+    height: 50px;
+}
+.navbar {
+    width: 100vw;
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    height: 50px;
+    border: 2px ridge cornflowerblue;
+    background: linear-gradient(0, cornflowerblue, lightblue);
+}
+
+ul li {
+    float: left;
+    border-right: 2px ridge cornflowerblue;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+ul li a:hover {
+        background: linear-gradient(0, mediumseagreen, palegreen);
+}
+ ul li a.active {
+    background: linear-gradient(0, cornflowerblue, lightblue);
+}
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html" target="_top">Home</a></li>
+            <li><a href="contact.html" target="_top">Contact</a></li>
+        </ul>
+    </nav>
+</body>
+</html>
