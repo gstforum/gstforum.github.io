@@ -8,3 +8,25 @@ body {
     flex-direction: column;
     align-items: center;
 }
+
+.tutorial-hero {
+    max-width: 760px;
+    color: white;
+    font-size: larger;
+    -webkit-text-stroke: 2px black;
+    paint-order: stroke fill;
+    background-position: center;
+    text-decoration: none;
+}
+
+.keyvalues th{
+    padding: 10px;
+    width: 250px;
+    outline: 2px solid black;
+}
+
+.keyvalues td{
+    padding: 10px;
+    width: 250px;
+    outline: 2px solid black;
+}
